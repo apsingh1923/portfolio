@@ -1,73 +1,81 @@
-# Welcome to your Lovable project
+# Ashish Singh Patel - Portfolio
 
-## Project info
+A modern, responsive portfolio website showcasing my work as a Full Stack Software Developer.
 
-**URL**: https://lovable.dev/projects/4cc7187a-76e0-42fe-adb3-96a2fbd09887
+## 🚀 Live Demo
 
-## How can I edit this code?
+Visit the live site: [Portfolio](https://apsingh1923.github.io/portfolio/)
 
-There are several ways of editing your application.
+## 💻 Tech Stack
 
-**Use Lovable**
+- **Frontend**: React.js, TypeScript, Vite
+- **Styling**: Tailwind CSS, shadcn/ui
+- **Deployment**: GitHub Pages
+- **Tools**: Git, GitHub Actions
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/4cc7187a-76e0-42fe-adb3-96a2fbd09887) and start prompting.
+## 🌟 Features
 
-Changes made via Lovable will be committed automatically to this repo.
+- Responsive design for all devices
+- Smooth scroll navigation
+- Modern UI with card-based layout
+- Professional blue gradient theme
+- Resume download functionality
+- Project showcase with live demos
+- Contact information and social links
 
-**Use your preferred IDE**
+## 📦 Installation
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+```bash
+# Clone the repository
+git clone https://github.com/apsingh1923/portfolio.git
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+# Navigate to project directory
+cd portfolio
 
-Follow these steps:
+# Install dependencies
+npm install
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## 🏗️ Build
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```bash
+# Build for production
+npm run build
 
-**Use GitHub Codespaces**
+# Preview production build
+npm run preview
+```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## 📄 Deploying to GitHub Pages
 
-## What technologies are used for this project?
+This project is configured for automatic deployment to GitHub Pages:
 
-This project is built with:
+1. Push your code to the `main` branch
+2. GitHub Actions will automatically build and deploy
+3. Your site will be available at `https://apsingh1923.github.io/portfolio/`
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### Manual Deployment
 
-## How can I deploy this project?
+If you need to deploy manually:
 
-Simply open [Lovable](https://lovable.dev/projects/4cc7187a-76e0-42fe-adb3-96a2fbd09887) and click on Share -> Publish.
+1. Update the `base` property in `vite.config.ts` to match your repository name
+2. Build the project: `npm run build`
+3. Deploy the `dist` folder to GitHub Pages
 
-## Can I connect a custom domain to my Lovable project?
+## 📧 Contact
 
-Yes, you can!
+- **Email**: apsingh1923@gmail.com
+- **Phone**: +91-8305283185
+- **GitHub**: [github.com/apsingh1923](https://github.com/apsingh1923)
+- **LinkedIn**: [linkedin.com/in/ashish-singh-patel](https://linkedin.com/in/ashish-singh-patel)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 📝 License
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is open source and available under the MIT License.
+
+---
+
+Built with ❤️ using React, Vite, and Lovable
