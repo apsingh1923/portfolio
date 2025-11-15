@@ -38,22 +38,29 @@ const Experience = () => {
               <li className="flex items-start gap-2">
                 <span className="w-2 h-2 bg-accent rounded-full mt-2"></span>
                 <span>
-                  Completed comprehensive training in Java programming, MySQL database 
-                  management, Frontend Technology, and Manual Testing
+                  Developed and tested full-stack web applications using Java, MySQL, HTML, CSS, 
+                  and JavaScript, improving code efficiency and application performance
                 </span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="w-2 h-2 bg-accent rounded-full mt-2"></span>
                 <span>
-                  Collaborated with industry professionals to participate in real-time 
-                  projects, demonstrating strong problem-solving skills
+                  Designed and implemented responsive user interfaces using React.js and modern 
+                  front-end frameworks, ensuring cross-browser compatibility and mobile responsiveness
                 </span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="w-2 h-2 bg-accent rounded-full mt-2"></span>
                 <span>
-                  Gained hands-on exposure to practical software development workflows 
-                  and best practices
+                  Collaborated with development team to implement software solutions following Agile 
+                  methodologies, participated in code reviews, and contributed to project documentation
+                </span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="w-2 h-2 bg-accent rounded-full mt-2"></span>
+                <span>
+                  Executed manual testing procedures to identify bugs and ensure software quality, 
+                  reducing defect rate and improving overall application stability
                 </span>
               </li>
             </ul>

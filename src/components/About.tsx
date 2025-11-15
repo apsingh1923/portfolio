@@ -10,10 +10,12 @@ const About = () => {
         <Card className="shadow-card hover:shadow-hover transition-smooth">
           <CardContent className="p-8">
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Full stack software developer with strong skills in front-end and back-end development. 
-              Experienced in building scalable, user-friendly applications using Java, SQL, HTML, CSS, 
-              and JavaScript. Passionate about creating efficient solutions and continuously learning 
-              new technologies to deliver high-quality software.
+              Results-driven Full Stack Software Developer with expertise in Java, JavaScript, React.js, 
+              SQL, and modern web technologies. Proven track record in developing scalable web applications, 
+              implementing responsive user interfaces, and optimizing database performance. Strong foundation 
+              in both front-end and back-end development with hands-on experience in software development 
+              lifecycle, version control (Git), and Agile methodologies. Committed to writing clean, 
+              maintainable code and delivering high-quality software solutions.
             </p>
           </CardContent>
         </Card>

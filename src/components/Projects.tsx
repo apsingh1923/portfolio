@@ -6,26 +6,26 @@ import { ExternalLink, Github } from "lucide-react";
 const Projects = () => {
   const projects = [
     {
-      title: "Task-buddy",
+      title: "Task Management Application (Task-buddy)",
       description:
-        "A task management app with add, edit, delete functionality and priority labels. Features an intuitive interface with task completion tracking and category organization.",
-      tags: ["React.js", "JavaScript", "Vite", "GitHub Pages"],
+        "Developed full-featured task management application using React.js with CRUD operations, priority-based task organization, and real-time status tracking. Implemented responsive design with Vite build optimization and deployed on GitHub Pages.",
+      tags: ["React.js", "JavaScript", "Vite", "GitHub Pages", "Responsive Design"],
       github: "https://github.com/apsingh1923/task-buddy",
       demo: "https://apsingh1923.github.io/task-buddy/",
     },
     {
-      title: "Simon Say Game",
+      title: "Interactive Memory Game (Simon Say Game)",
       description:
-        "Interactive memory-based game with random color sound sequences, dynamic difficulty, engaging animations, and score tracking. Fully responsive UI for all devices.",
-      tags: ["HTML", "CSS", "JavaScript", "Responsive"],
+        "Built browser-based memory game featuring dynamic pattern generation, progressive difficulty levels, and score tracking system. Utilized JavaScript DOM manipulation, CSS animations, and audio integration for enhanced user experience across all devices.",
+      tags: ["HTML5", "CSS3", "JavaScript", "DOM Manipulation", "Responsive"],
       github: "https://github.com/apsingh1923/Simon-Say-Game",
       demo: "https://apsingh1923.github.io/Simon-Say-Game/",
     },
     {
       title: "Online Voting Management System",
       description:
-        "Secure online voting platform for digital elections with user-friendly UI. Features SQL database with JDBC for voter details, vote tracking, and one-person-one-vote integrity.",
-      tags: ["Java", "SQL", "JavaScript", "JDBC"],
+        "Engineered secure voting platform with MySQL database integration using JDBC for data persistence. Implemented user authentication, vote validation, and duplicate prevention logic ensuring one-person-one-vote integrity. Designed normalized database schema for efficient data management.",
+      tags: ["Java", "MySQL", "JDBC", "SQL", "Database Design"],
       github: "#",
       demo: "#",
     },
