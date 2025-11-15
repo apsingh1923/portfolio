@@ -57,6 +57,7 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        "hero-bg": "hsl(var(--hero-bg))",
       },
       borderRadius: {
         lg: "var(--radius)",
