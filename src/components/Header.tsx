@@ -40,10 +40,10 @@ const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-foreground hover:text-primary transition-smooth font-medium relative group"
+                className="text-foreground hover:text-accent transition-smooth font-medium relative group hover:font-semibold"
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-primary to-accent transition-all group-hover:w-full"></span>
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all group-hover:w-full"></span>
               </a>
             ))}
             <Button 
