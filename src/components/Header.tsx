@@ -30,9 +30,6 @@ const Header = () => {
     >
       <nav className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
-          <a href="#" className="text-2xl font-bold text-primary hover:text-accent transition-smooth">
-            AP
-          </a>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
@@ -40,19 +37,13 @@ const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-foreground hover:text-accent transition-smooth font-medium relative group hover:font-semibold"
+                className="text-foreground hover:bg-primary/10 transition-smooth font-medium px-3 py-2 rounded-md"
               >
                 {link.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all group-hover:w-full"></span>
               </a>
             ))}
-            <Button 
-              variant="ghost" 
-              size="sm" 
-              asChild 
-              className="hover:bg-primary/10 transition-smooth"
-            >
-              <a href="/Ashish_Singh_Patel_Resume.pdf" download>
+            <Button asChild className="transition-smooth shadow-lg hover:shadow-xl">
+              <a href="/Ashish_Singh_Patel_Resume.pdf" download="Ashish_Singh_Patel_Resume.pdf">
                 <Download className="mr-2 h-4 w-4" />
                 Resume
               </a>
@@ -79,24 +70,20 @@ const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-foreground hover:text-primary transition-smooth font-medium py-2"
+                className="text-foreground hover:bg-primary/10 transition-smooth font-medium py-2 px-3 rounded-md"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.label}
               </a>
             ))}
-            <Button 
-              variant="outline" 
-              asChild 
-              className="w-full"
-            >
+            <Button asChild className="w-full">
               <a 
                 href="/Ashish_Singh_Patel_Resume.pdf" 
-                download
+                download="Ashish_Singh_Patel_Resume.pdf"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 <Download className="mr-2 h-4 w-4" />
-                Download Resume
+                Resume
               </a>
             </Button>
             <Button asChild className="w-full">
