@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Download } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -29,7 +29,7 @@ const Header = () => {
       }`}
     >
       <nav className="container mx-auto px-4 py-4">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-end">
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
@@ -43,19 +43,13 @@ const Header = () => {
               </a>
             ))}
             <Button asChild className="transition-smooth shadow-lg hover:shadow-xl">
-              <a href="/Ashish_Singh_Patel_Resume.pdf" download="Ashish_Singh_Patel_Resume.pdf">
-                <Download className="mr-2 h-4 w-4" />
-                Resume
-              </a>
-            </Button>
-            <Button asChild className="transition-smooth shadow-lg hover:shadow-xl">
               <a href="#contact">Contact</a>
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden text-foreground hover:text-primary transition-smooth"
+            className="md:hidden text-foreground hover:text-primary transition-smooth ml-auto"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -76,16 +70,6 @@ const Header = () => {
                 {link.label}
               </a>
             ))}
-            <Button asChild className="w-full">
-              <a 
-                href="/Ashish_Singh_Patel_Resume.pdf" 
-                download="Ashish_Singh_Patel_Resume.pdf"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                <Download className="mr-2 h-4 w-4" />
-                Resume
-              </a>
-            </Button>
             <Button asChild className="w-full">
               <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
                 Contact
