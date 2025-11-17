@@ -53,7 +53,7 @@ const Hero = () => {
               <Github size={32} />
             </a>
             <a
-              href="https://linkedin.com/in/ashish-singh-patel"
+              href="https://www.linkedin.com/in/ashish-singh-patel-941702200/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white hover:text-accent transition-smooth hover:scale-110"
