@@ -37,7 +37,7 @@ const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-foreground hover:bg-primary/10 transition-smooth font-medium px-3 py-2 rounded-md"
+                className="text-foreground hover:bg-primary/10 hover:scale-105 transition-smooth font-medium px-3 py-2 rounded-md"
               >
                 {link.label}
               </a>
@@ -64,7 +64,7 @@ const Header = () => {
               <a
                 key={link.href}
                 href={link.href}
-                className="text-foreground hover:bg-primary/10 transition-smooth font-medium py-2 px-3 rounded-md"
+                className="text-foreground hover:bg-primary/10 hover:scale-105 transition-smooth font-medium py-2 px-3 rounded-md"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.label}
